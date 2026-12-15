@@ -2,7 +2,7 @@
 
 ## People’s Mediation Law, Arts. 3, 17, 18, 23 and 26 · Voluntary participation, party rights and advice after unsuccessful mediation
 
-[Statutory text](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201101/t20110101_781290.html) (cn_09_009), effective 2011-01-01, checked 2026-12-15.
+[Statutory text](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201101/t20110101_781290.html) (cn_09_009), adopted and promulgated 2010-08-28, effective 2011-01-01, checked 2026-12-15.
 
 Module `CnLaw.Semantics.Procedural.PeopleMediation.VoluntaryProcess`, namespace `CnLaw.Semantics.PeopleMediation.VoluntaryProcess`.
 

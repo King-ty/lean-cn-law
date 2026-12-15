@@ -2,7 +2,7 @@
 
 ## 人民调解法第3、17、18、23、26条 · 调解意愿、权利保障与调解不成后的告知
 
-[法律原文](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201101/t20110101_781290.html)（cn_09_009），2011-01-01 施行，2026-12-15 核对。
+[法律原文](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201101/t20110101_781290.html)（cn_09_009），2010-08-28 通过、公布，2011-01-01 施行，2026-12-15 核对。
 
 模块 `CnLaw.Semantics.Procedural.PeopleMediation.VoluntaryProcess`，命名空间 `CnLaw.Semantics.PeopleMediation.VoluntaryProcess`。
 

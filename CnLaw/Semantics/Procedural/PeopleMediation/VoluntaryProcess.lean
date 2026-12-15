@@ -1,11 +1,11 @@
 import CnLaw.Kernel.LegalModel.Attributes
 import CnLaw.Kernel.Organization
-
+import CnLaw.Semantics.Procedural.PeopleMediation.Organization
 /-!
 # 人民调解法第3、17、18、23、26条 · 调解意愿、权利保障与调解不成后的告知
-版本施行日 2011-01-01，核对日期 2026-12-15。
+2010-08-28 通过、公布，2011-01-01 施行，核对日期 2026-12-15。
 https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201101/t20110101_781290.html
-按同一民间纠纷分阶段取证。第18条受理前的申请指引与第26条调解不成时的维权告知对象不同。
+按同一民间纠纷分阶段取证。第18条受理前的申请指引与第26条调解不成时的维权告知内容不同。
 -/
 
 namespace CnLaw.Semantics.PeopleMediation.VoluntaryProcess
@@ -24,8 +24,8 @@ private theorem not_pos (a : FactStatus) :
 /-- 告知向人民调解委员会申请，只生成一种可选择的指引。 -/
 @[legal_model] def referral :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_09_009", "2011-01-01", 18, "1"⟩,
-        "基层人民法院、公安机关对适宜通过人民调解方式解决的纠纷，可以在受理前告知当事人向人民调解委员会申请调解。"⟩
+  ⟨{ source := mediationFamily.source .enacted2010 18 "1"
+        "基层人民法院、公安机关对适宜通过人民调解方式解决的纠纷，可以在受理前告知当事人向人民调解委员会申请调解。"
      methods := [.literal]
      conclusion := "基层法院或者公安机关，纠纷适宜人民调解且尚未受理，可以作本条告知。"
      scopeNote := "只查告知权限，不由告知推导申请、调解同意或前置程序。"
@@ -43,13 +43,13 @@ theorem before_acceptance :
     referral.expected .negated .established .established .negated = .negated ∧
     referral.expected .established .negated .undetermined .established = .undetermined := by decide
 
-@[legal_source] def voluntary : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 3, "1.1"⟩
-  quotation := "（一）在当事人自愿、平等的基础上进行调解；"
+@[legal_source] def voluntary : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 3 "1.1"
+    "（一）在当事人自愿、平等的基础上进行调解；"
 
-@[legal_source] def partyChoice : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 23, "1.2"⟩
-  quotation := "（二）接受调解、拒绝调解或者要求终止调解；"
+@[legal_source] def partyChoice : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 23 "1.2"
+    "（二）接受调解、拒绝调解或者要求终止调解；"
 
 @[legal_model] structure Start where
   application : FactStatus
@@ -60,8 +60,8 @@ theorem before_acceptance :
 
 /-- 第一项仅识别启动来源，第二项核对按该来源实际开展调解所需的意愿与平等条件。 -/
 @[legal_model] def commencement : LegalModel (Start → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_09_009", "2011-01-01", 17, "1"⟩,
-        "当事人可以向人民调解委员会申请调解；人民调解委员会也可以主动调解。当事人一方明确拒绝调解的，不得调解。"⟩
+  ⟨{ source := mediationFamily.source .enacted2010 17 "1"
+        "当事人可以向人民调解委员会申请调解；人民调解委员会也可以主动调解。当事人一方明确拒绝调解的，不得调解。"
      methods := [.literal, .systematic]
      supporting := [⟨voluntary, .relatedProvision, "主动调解仍受自愿、平等约束。"⟩,
        ⟨partyChoice, .relatedProvision, "拒绝或者要求终止是当事人权利。"⟩]
@@ -106,20 +106,20 @@ theorem guidance_alone :
   expressViews : FactStatus
   voluntaryAgreement : FactStatus
 
-@[legal_source] def mediator : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 23, "1.1"⟩
-  quotation := "（一）选择或者接受人民调解员；"
+@[legal_source] def mediator : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 23 "1.1"
+    "（一）选择或者接受人民调解员；"
 
-@[legal_source] def publicity : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 23, "1.3"⟩
-  quotation := "（三）要求调解公开进行或者不公开进行；"
+@[legal_source] def publicity : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 23 "1.3"
+    "（三）要求调解公开进行或者不公开进行；"
 
-@[legal_source] def selfDetermination : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 23, "1.4"⟩
-  quotation := "（四）自主表达意愿、自愿达成调解协议。"
+@[legal_source] def selfDetermination : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 23 "1.4"
+    "（四）自主表达意愿、自愿达成调解协议。"
 
 @[legal_model] def protectedChoices : LegalModel (Freedoms → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_09_009", "2011-01-01", 23, "1"⟩, "当事人在人民调解活动中享有下列权利："⟩
+  ⟨{ source := mediationFamily.source .enacted2010 23 "1" "当事人在人民调解活动中享有下列权利："
      methods := [.literal, .systematic]
      supporting := [⟨mediator, .relatedProvision, "选择、接受调解员。"⟩,
        ⟨partyChoice, .relatedProvision, "接受、拒绝和要求终止。"⟩,
@@ -154,9 +154,9 @@ theorem private_request_distinct :
       protectedChoices.expected {r with requestPrivate := .negated} = .negated ∧
       protectedChoices.expected {r with requestPrivate := .undetermined} = .undetermined := by decide
 
-@[legal_source] def remedies : LawSource.SourceText where
-  provision := ⟨.registered "cn_09_009", "2011-01-01", 3, "1.3"⟩
-  quotation := "（三）尊重当事人的权利，不得因调解而阻止当事人依法通过仲裁、行政、司法等途径维护自己的权利。"
+@[legal_source] def remedies : LawSource.SourceText :=
+  mediationFamily.source .enacted2010 3 "1.3"
+    "（三）尊重当事人的权利，不得因调解而阻止当事人依法通过仲裁、行政、司法等途径维护自己的权利。"
 
 /-- 阻挠合法救济和调解不成时未履行积极义务分别判断。 -/
 @[legal_model] structure Outcome where
@@ -166,8 +166,8 @@ theorem private_request_distinct :
   obstructedRemedy : FactStatus
 
 @[legal_model] def outstanding : LegalModel (Outcome → FactStatus × FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_09_009", "2011-01-01", 26, "1"⟩,
-        "人民调解员调解纠纷，调解不成的，应当终止调解，并依据有关法律、法规的规定，告知当事人可以依法通过仲裁、行政、司法等途径维护自己的权利。"⟩
+  ⟨{ source := mediationFamily.source .enacted2010 26 "1"
+        "人民调解员调解纠纷，调解不成的，应当终止调解，并依据有关法律、法规的规定，告知当事人可以依法通过仲裁、行政、司法等途径维护自己的权利。"
      methods := [.literal, .systematic]
      supporting := [⟨remedies, .relatedProvision, "第3条禁止阻碍依法维权，不以调解不成为条件。"⟩]
      conclusion := "依次核对调解不成但尚未终止、调解不成但尚未依法告知、因调解阻碍合法维权三个问题。"
