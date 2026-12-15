@@ -1,5 +1,6 @@
 import CnLaw.Kernel.LegalModel.Attributes
 import CnLaw.Kernel.Organization
+import CnLaw.Semantics.Social.Charity.Fundraising
 
 /-!
 # 慈善捐赠的协议履行、困难例外与双向救济
@@ -16,7 +17,7 @@ open CnLaw CnLaw.Organization
 /-- 输出签订书面协议义务以及该义务已触发但尚未签订的状态。 -/
 @[legal_model] def writtenForm :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 39, "1"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 39 "1",
         "慈善组织接受捐赠，捐赠人要求签订书面捐赠协议的，慈善组织应当与捐赠人签订书面捐赠协议。"⟩
      methods := [.literal]
      conclusion := "慈善组织接受捐赠与捐赠人要求书面协议共同触发签订义务。另核是否仍未签订。"
@@ -37,7 +38,7 @@ theorem uncertain_signature :
 
 @[legal_model] def conflictedDesignation :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 40, "1"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 40 "1",
         "捐赠人与慈善组织约定捐赠财产的用途和受益人时，不得指定或者变相指定捐赠人的利害关系人作为受益人。"⟩
      methods := [.literal]
      conclusion := "约定用途和受益人时，直接指定与变相指定均受限制，须指向捐赠人的利害关系人。"
@@ -64,7 +65,7 @@ theorem relationship_needed (d i : FactStatus) :
   explainedPublicly : FactStatus
 
 @[legal_model] def mayStop : LegalModel (Hardship → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 41, "2"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 41 "2",
         "捐赠人公开承诺捐赠或者签订书面捐赠协议后经济状况显著恶化，严重影响其生产经营或者家庭生活的，经向公开承诺捐赠地或者书面捐赠协议签订地的县级以上人民政府民政部门报告并向社会公开说明情况后，可以不再履行捐赠义务。"⟩
      methods := [.literal]
      conclusion := "须在公开承诺或签订书面协议之后显著恶化，严重影响生产经营或家庭生活，向法定地点之一报告并向社会公开说明。"
@@ -109,14 +110,14 @@ theorem earlier_deterioration (b f : FactStatus) :
 
 /-- 第一项为要求交付，第二项为拒不交付后的司法救济入口。 -/
 @[legal_model] def demand : LegalModel (Delivery → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 41, "1"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 41 "1",
         "捐赠人应当按照捐赠协议履行捐赠义务。捐赠人违反捐赠协议逾期未交付捐赠财产，有下列情形之一的，慈善组织或者其他接受捐赠的人可以要求交付；捐赠人拒不交付的，慈善组织和其他接受捐赠的人可以依法向人民法院申请支付令或者提起诉讼："⟩
      methods := [.literal, .systematic]
      supporting := [
-       ⟨⟨⟨.registered "cn_06_024", "2024-09-05", 41, "1.1"⟩,
+       ⟨⟨.fromFamily CharityFundraising.family .v2023 41 "1.1",
           "（一）捐赠人通过广播、电视、报刊、互联网等媒体公开承诺捐赠的；"⟩,
          .relatedProvision, "媒体公开承诺为独立路径，媒体例举不封闭。"⟩,
-       ⟨⟨⟨.registered "cn_06_024", "2024-09-05", 41, "1.2"⟩,
+       ⟨⟨.fromFamily CharityFundraising.family .v2023 41 "1.2",
           "（二）捐赠财产用于本法第三条第一项至第三项规定的慈善活动，并签订书面捐赠协议的。"⟩,
          .relatedProvision, "另一条路径要求用途及书面形式兼备。"⟩,
        ⟨mayStop.reading.source, .relatedProvision, "认定违反捐赠协议前须核查例外及其实际行使。"⟩]
@@ -190,7 +191,7 @@ theorem specific_goods :
 /-- 仅查确需变更时两个来源各自的程序要件，可能同时适用。 -/
 @[legal_model] def changeOfUse :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 56, "1"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 56 "1",
         "慈善组织开展慈善活动，应当依照法律法规和章程的规定，按照募捐方案或者捐赠协议使用捐赠财产。慈善组织确需变更募捐方案规定的捐赠财产用途的，应当报原备案的民政部门备案；确需变更捐赠协议约定的捐赠财产用途的，应当征得捐赠人同意。"⟩
      methods := [.literal]
      conclusion := "确需改变募捐方案用途时查原备案民政部门备案，确需改变协议用途时查捐赠人同意，两项分别判断。"
@@ -208,7 +209,7 @@ theorem both_changes (f c : FactStatus) :
 
 @[legal_model] def donorRemedy :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_06_024", "2024-09-05", 42, "2"⟩,
+  ⟨{ source := ⟨.fromFamily CharityFundraising.family .v2023 42 "2",
         "慈善组织违反捐赠协议约定的用途，滥用捐赠财产的，捐赠人有权要求其改正；拒不改正的，捐赠人可以向县级以上人民政府民政部门投诉、举报或者向人民法院提起诉讼。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨changeOfUse.reading.source, .relatedProvision, "按依法变更后的有效约定核查用途。"⟩]
