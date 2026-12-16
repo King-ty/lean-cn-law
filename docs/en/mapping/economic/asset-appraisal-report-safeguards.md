@@ -2,15 +2,15 @@
 
 [Asset Appraisal Law of the People’s Republic of China](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_4a57124de6414b9eb2db48bfcdaef0c3.html) (adopted 2016-07-02, effective 2016-12-01, `cn_05_047`). Module and namespace `CnLaw.Semantics.Economic.AssetAppraisal.ReportSafeguards`.
 
-| Article | Test and scope | Theorems |
+| Article and proof | Test and scope | Theorems |
 | --- | --- | --- |
-| 24 | For one accepted engagement the number of designated specialists fixes the remaining shortfall of professionals. Signatures do not cure a deficient assignment. | `assignment_shortfall`, `signatures_cannot_replace_assignment` |
-| 27 | The general rule requires signatures by at least two professionals handling this engagement and the firm’s seal. A seal cannot cure a single signature. | `report_iff`, `seal_alone_insufficient` |
-| 28 | Statutory appraisal adds tests at designation and signature. Meeting both with the seal entails the general staffing and execution minima. | `statutory_team_iff`, `ordinary_team_iff`, `statutory_implies_ordinary` |
-| 28 | Just one designated specialist or just one signing appraiser can separate the general and statutory results. Unresolved statutory status leaves these cases open. | `one_specialist`, `one_appraiser_signature` |
-| 26 | Where standards permit only one method, zero fails and two conflicts with the restriction. Otherwise at least two are required. | `methods_iff`, `sole_is_not_waiver` |
-| 26 | With one method, passing both checks requires the exception and an internal review. | `no_review`, `sole_and_review` |
-| 29 | The minima are 15 and 30 years. Uncertainty about statutory status affects the result precisely from 15 to under 30 completed years. | `archive_iff`, `archive_uncertain_iff`, `archive_endpoints` |
+| [24](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L40) | For one accepted engagement the number of designated specialists fixes the remaining shortfall of professionals. Signatures do not cure a deficient assignment. | `assignment_shortfall`, `signatures_cannot_replace_assignment` |
+| [27](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L58) | The general rule requires signatures by at least two professionals handling this engagement and the firm’s seal. A seal cannot cure a single signature. | `CnLaw.Semantics.Economic.AssetAppraisal.ReportSafeguards.report_iff`, `seal_alone_insufficient` |
+| [28](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L89) | Statutory appraisal adds tests at designation and signature. Meeting both with the seal entails the general staffing and execution minima. | `statutory_team_iff`, `ordinary_team_iff`, `statutory_implies_ordinary` |
+| [28](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L123) | Just one designated specialist or just one signing appraiser can separate the general and statutory results. Unresolved statutory status leaves these cases open. | `one_specialist`, `one_appraiser_signature` |
+| [26](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L138) | Where standards permit only one method, zero fails and two conflicts with the restriction. Otherwise at least two are required. | `methods_iff`, `sole_is_not_waiver` |
+| [26](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L160) | With one method, passing both checks requires the exception and an internal review. | `no_review`, `sole_and_review` |
+| [29](../../../../CnLaw/Semantics/Economic/AssetAppraisal/ReportSafeguards.lean#L178) | The minima are 15 and 30 years. Uncertainty about statutory status affects the result precisely from 15 to under 30 completed years. | `CnLaw.Semantics.Economic.AssetAppraisal.ReportSafeguards.archive_iff`, `archive_uncertain_iff`, `archive_endpoints` |
 
 Articles 3(2) and 8(1) supply the engagement and personnel categories. Whether a law or administrative regulation requires appraisal is an external fact. State ownership alone does not settle it. Count verified distinct people at each stage. Unknown counts cannot be entered as zero. Split designees into appraisers of the relevant specialty and other professionals. Count only signers who actually handled this engagement, separating appraisers from other professionals. The two rosters need not be assumed identical. Article 28 expressly mentions specialty at designation and handling at signature.
 
