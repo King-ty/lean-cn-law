@@ -2,15 +2,15 @@
 
 [Statutory text](https://www.shanghai.gov.cn/zjfcgj/20250919/55e60eb8ae9a44e9b8ed7d9f71392ce5.html) (`cn_06_027`). Module and namespace `CnLaw.Semantics.Social.LegalAid.ServiceTermination`.
 
-| Article | Facts and conclusion | Theorems |
+| Article and proof | Facts and conclusion | Theorems |
 | --- | --- | --- |
-| 46 | After accepting assignment, refusal, delay or cessation without cause breaches paragraph 1. An unexplained stop leaves justification and breach unresolved. | `interruption_iff`, `reason_open` |
-| 47 | Truthful relevant statements, timely evidence and assistance are cumulative. Evidence can be late even when all eight grounds in Article 48 are excluded. | `cooperation_iff`, `late_materials_alone` |
-| 48 | Any complete ground triggers the agency’s duty to decide termination. Ruling out only the first seven leaves the residual ground open. | `decision_iff`, `residual_open` |
-| 48 | Item 4 requires a change in finances leading to ineligibility. Item 7 requires a justified request. With no other grounds the outstanding condition determines each result. | `lost_eligibility_suffices`, `means_change_only`, `request_only` |
-| 48 | A missed report requires discovery of an actual ground and failure to report promptly. A private appointment can trigger the agency duty before staff discovery. | `missed_report_iff`, `undiscovered_retainer` |
-| 55 | Default by either the agency or staff supports both a complaint and a request for replacement. Unjustified delay after accepting assignment suffices. | `remedies_iff`, `delay_suffices`, `agency_alone` |
-| 56 | After receipt, improper handling or lack of timely notice of the result is a lapse. A failure to handle with receipt unresolved leaves this conclusion open. | `complaint_lapse_iff`, `missing_notice`, `receipt_unknown` |
+| [46](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L46) | After accepting assignment, refusal, delay or cessation without cause breaches paragraph 1. An unexplained stop leaves justification and breach unresolved. | `interruption_iff`, `reason_open` |
+| [47](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L67) | Truthful relevant statements, timely evidence and assistance are cumulative. Evidence can be late even when all eight grounds in Article 48 are excluded. | `CnLaw.Semantics.Social.LegalAid.ServiceTermination.cooperation_iff`, `late_materials_alone` |
+| [48](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L116) | Any complete ground triggers the agency’s duty to decide termination. Ruling out only the first seven leaves the residual ground open. | `CnLaw.Semantics.Social.LegalAid.ServiceTermination.decision_iff`, `residual_open` |
+| [48](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L126) | Item 4 requires a change in finances leading to ineligibility. Item 7 requires a justified request. With no other grounds the outstanding condition determines each result. | `lost_eligibility_suffices`, `means_change_only`, `request_only` |
+| [48](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L168) | A missed report requires discovery of an actual ground and failure to report promptly. A private appointment can trigger the agency duty before staff discovery. | `missed_report_iff`, `undiscovered_retainer` |
+| [55](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L192) | Default by either the agency or staff supports both a complaint and a request for replacement. Unjustified delay after accepting assignment suffices. | `remedies_iff`, `delay_suffices`, `agency_alone` |
+| [56](../../../../CnLaw/Semantics/Social/LegalAid/ServiceTermination.lean#L217) | After receipt, improper handling or lack of timely notice of the result is a lapse. A failure to handle with receipt unresolved leaves this conclusion open. | `complaint_lapse_iff`, `CnLaw.Semantics.Social.LegalAid.ServiceTermination.missing_notice`, `CnLaw.Semantics.Social.LegalAid.ServiceTermination.receipt_unknown` |
 
 The Legal Aid Law of the PRC was adopted on 2021-08-20 and took effect on 2022-01-01. Check a single matter. Article 46(1) addresses assigned staff who accepted the assignment. All three duties under Article 47 must be due. Supply a legal assessment for Article 48(1)(2) as a whole, including concealment of material facts or false evidence. For item 4, ineligibility must result from the change in finances. Check other statutory grounds separately. Justification, default and timeliness are external findings. Unresolved facts remain open. Actual reporting, decisions and service are separate events.
 
