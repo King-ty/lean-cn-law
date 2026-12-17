@@ -34,7 +34,7 @@ private theorem absent (a : FactStatus) :
 @[legal_model] def withinScope :
     LegalModel (Material → FactStatus) :=
   ⟨{ source := auditFamily.source .amended2021 34 "1"
-        "审计机关有权要求被审计单位按照审计机关的规定提供财务、会计资料以及与财政收支、财务收支有关的业务、管理等资料，包括电子数据和有关文档。被审计单位不得拒绝、拖延、谎报。"
+        "审计机关有权要求被审计单位按照审计机关的规定提供财务、会计资料以及与财政收支、财务收支有关的业务、管理等资料，包括电子数据和有关文档。"
      methods := [.literal]
      conclusion := "财务会计资料纳入本款，业务管理等资料另核与财政收支或财务收支的联系。"
      scopeNote := "只核资料种类。相关电子数据及文档按内容归类，电子形式本身不扩张范围。"
