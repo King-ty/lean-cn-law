@@ -1,0 +1,62 @@
+[
+ {
+  "law_id": "cn_04_045",
+  "article": "38",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.notice_defect_iff"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "38",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.notice_pending_iff"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "39",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.uses_missing_iff"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "39",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.uses_stable_under_notice_change"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "63",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.discipline_defect_iff"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "63",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.discipline_unconfirmed_scope"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "63",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.defence_aggravation_decisive"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "65",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.release_barred_iff"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "65",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.repeat_controls_release"
+ },
+ {
+  "law_id": "cn_04_045",
+  "article": "65",
+  "module": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence",
+  "theorem": "CnLaw.Semantics.Administrative.CivilServant.DisciplineEvidence.unconfirmed_release_effects"
+ }
+]
