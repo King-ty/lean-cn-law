@@ -1,0 +1,62 @@
+[
+ {
+  "law_id": "cn_09_007",
+  "article": "31",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.composition_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "31",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.composition_pending_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "32",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.formation_notice_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "32",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.formation_notice_proved_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "33",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.recusal_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "33",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.recusal_decision_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "33",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.recusal_notice_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "33",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.decision_before_notice_evidence"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "34",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.removal_negated_iff"
+ },
+ {
+  "law_id": "cn_09_007",
+  "article": "34",
+  "module": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence",
+  "theorem": "CnLaw.Semantics.Procedural.LaborArbitration.FormationRecusalEvidence.interest_and_award_separate"
+ }
+]
